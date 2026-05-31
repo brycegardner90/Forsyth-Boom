@@ -164,7 +164,7 @@ Bryce Gardner
 | Project | Topic | Tools |
 |---|---|---|
 | [Project 1 — Video Game Sales Analysis](https://github.com/brycegardner90/video-game-sales-analysis) | Global video game sales trends (1980–2020) | SQL · Power BI |
-| [Project 2 — NFL Penalty Bias Analysis](https://github.com/brycegardner90/nfl-penalty-bias-analysis) | Do certain NFL teams get more blown calls? | Python · SQL · Power BI |
-| [Project 3 — Atlanta Rising](https://github.com/brycegardner90/atlanta-rising) | Atlanta's century of economic & demographic growth | Python · SQLite · Power BI |
-| [Project 4 — Restaurants of the Century](https://github.com/brycegardner90/restaurants-of-the-century) | National restaurant industry analysis | Python · SQLite · Tableau |
+| [Project 2 — NFL Penalty Bias Analysis](https://github.com/brycegardner90/nfl-penalty-analysis) | Do certain NFL teams get more blown calls? | Python · SQL · Power BI |
+| [Project 3 — Atlanta Rising](https://github.com/brycegardner90/Atlanta-Rising-A-Century-of-Growth) | Atlanta's century of economic & demographic growth | Python · SQLite · Power BI |
+| [Project 4 — Restaurant Industry Analysis](https://github.com/brycegardner90/restaurant-industry-analysis) | National restaurant industry analysis | Python · SQLite · Tableau |
 | **Project 5 — The Forsyth Boom** *(you are here)* | Forsyth County small business & growth analysis | Python · SQLite · Tableau |
