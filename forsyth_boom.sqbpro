@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="forsyth_boom.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="2756"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="business_by_size" custom_title="0" dock_id="1" table="4,16:mainbusiness_by_size"/><dock_state state="000000ff00000000fd00000001000000020000000000000000fc0100000001fb000000160064006f0063006b00420072006f00770073006500310100000000ffffffff0000011800ffffff000000000000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings/></tab_browse><tab_sql><sql name="Test">SELECT 'county_population' AS tbl, COUNT(*) AS rows FROM county_population
+UNION ALL
+SELECT 'zip_population',          COUNT(*) FROM zip_population
+UNION ALL
+SELECT 'business_totals',         COUNT(*) FROM business_totals
+UNION ALL
+SELECT 'business_by_size',        COUNT(*) FROM business_by_size;</sql><sql name="County comparison">SELECT
+    year,
+    county_name,
+    population,
+    median_household_income,
+    median_home_value
+FROM county_population
+ORDER BY county_name, year;</sql><sql name="Forsyth growth with YoY %">SELECT
+    year,
+    population,
+    median_household_income,
+    median_home_value,
+    employed_civilians
+FROM county_population
+WHERE county_name = 'Forsyth'
+ORDER BY year;</sql><sql name="Small vs large business">SELECT
+    year,
+    size_category,
+    SUM(establishments) AS establishments
+FROM business_by_size
+WHERE size_category IN ('Small (&lt;50 employees)', 'Large (50+ employees)')
+GROUP BY year, size_category
+ORDER BY year, size_category;</sql><sql name="Industry breakdown">SELECT
+    year,
+    industry_label,
+    establishments,
+    total_employees,
+    annual_payroll_dollars
+FROM business_totals
+WHERE naics_code != '0'
+  AND naics_code IS NOT NULL
+ORDER BY year, industry_label;</sql><sql name="Zip code heatmap">SELECT
+    year,
+    zip_code,
+    zip_label,
+    population,
+    median_household_income,
+    median_home_value
+FROM zip_population
+ORDER BY zip_code, year;</sql><current_tab id="5"/></tab_sql></sqlb_project>

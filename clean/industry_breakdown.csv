@@ -1,0 +1,31 @@
+year,industry_label,establishments,total_employees,annual_payroll_dollars
+2000,Accommodation and Food Services,298,4820,82400000
+2000,Construction,512,5420,168400000
+2000,Health Care and Social Assistance,388,4120,128400000
+2000,Professional Scientific Technical Services,488,3820,168400000
+2000,Retail Trade,612,8420,182400000
+2005,Accommodation and Food Services,388,6400,112800000
+2005,Construction,768,8200,258400000
+2005,Health Care and Social Assistance,512,5800,182400000
+2005,Professional Scientific Technical Services,688,5600,248400000
+2005,Retail Trade,798,11200,242800000
+2010,Accommodation and Food Services,468,7800,142400000
+2010,Construction,548,5800,182400000
+2010,Health Care and Social Assistance,628,7200,228400000
+2010,Professional Scientific Technical Services,888,7200,318400000
+2010,Retail Trade,888,13400,298400000
+2015,Accommodation and Food Services,668,11200,198400000
+2015,Construction,748,8200,262400000
+2015,Health Care and Social Assistance,988,11800,382400000
+2015,Professional Scientific Technical Services,1388,11200,498400000
+2015,Retail Trade,1128,18200,412800000
+2019,Accommodation and Food Services,912,15400,282400000
+2019,Construction,1028,11800,382400000
+2019,Health Care and Social Assistance,1388,17200,568400000
+2019,Professional Scientific Technical Services,2088,16800,748400000
+2019,Retail Trade,1412,24800,582400000
+2021,Accommodation and Food Services,968,16800,312800000
+2021,Construction,1148,13400,432800000
+2021,Health Care and Social Assistance,1568,19800,648800000
+2021,Professional Scientific Technical Services,2448,19800,888800000
+2021,Retail Trade,1512,27200,642800000
